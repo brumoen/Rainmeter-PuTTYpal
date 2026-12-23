@@ -1,4 +1,4 @@
-# Rainmaker PuTTYpal Skin
+# Rainmeter PuTTYpal Skin
 
 A Rainmeter conversion of **PuTTYpal**, the Windows Sidebar gadget by Matt Dwyer.
 
